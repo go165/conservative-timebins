@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conservative-timebins"
+version = "0.1.0"
+description = "Rebin bounded time observations while preserving totals and reporting coverage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["time-series", "rebinning", "precipitation", "coverage", "intervals"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Repository = "https://github.com/go165/conservative-timebins"
+Issues = "https://github.com/go165/conservative-timebins/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
